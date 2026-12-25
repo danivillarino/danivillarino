@@ -27,4 +27,4 @@ Software Engineering student at Universidad Autónoma de Yucatán (UADY), expect
 
 ---
 
-*Open to software engineering internships — let's connect.*
+*Let’s connect!*
